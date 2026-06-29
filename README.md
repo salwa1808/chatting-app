@@ -83,4 +83,4 @@ Login menggunakan dua akun berbeda, lalu coba kirim pesan melalui private chat a
 
 ## Pembuat
 
-Nasywa Alifta
+Nabila Salwa Aliza
